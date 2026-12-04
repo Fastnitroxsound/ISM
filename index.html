@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISM - Páginas web que te consiguen clientes</title>
+<meta name="description" content="Páginas web que te consiguen clientes. Mirá ejemplos reales: OscSpa y Stefi Nail. Turnos por WhatsApp y en Google.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ISM - Páginas web que te consiguen clientes">
+<meta property="og:description" content="Mirá ejemplos reales: OscSpa y Stefi Nail. Tu negocio con turnos por WhatsApp y en Google.">
+<meta property="og:url" content="https://ism.com.ar">
+<link rel="icon" href="data:image/svg+xml,[STRIPPED]">
+<style>
+  body{margin:0;font-family:Arial,sans-serif;background:#fff;color:#111;text-align:center}
+  .top{background:#000;color:#fff;padding:0;position:sticky;top:0;left:0;right:0;height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;z-index:50}
+  .top canvas{position:absolute;inset:0;width:100%;height:100%}
+  .top .contenido{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;padding:0 12px;box-sizing:border-box}
+  .top h1{font-family:'Courier New',monospace;font-size:clamp(80px,20vw,150px);letter-spacing:12px;margin:0;line-height:1;color:#00ff41;text-shadow:0 0 10px #00ff41,0 0 25px #00ff41,0 0 50px #00ff41,0 0 80px #00e63a}
+  .top p{font-size:19px;color:#ddd;margin:10px 0 0 0;text-shadow:0 0 10px #000}
+  .btn{display:inline-block;background:#25D366;color:#fff;padding:16px 28px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px;margin-top:15px;position:relative;z-index:2;white-space:nowrap}
+  .top.compact{height:64px}
+  .top.compact .contenido{flex-direction:row;justify-content:space-between;gap:8px}
+  .top.compact h1{font-size:28px;letter-spacing:4px;text-shadow:0 0 8px #00ff41}
+  .top.compact p{font-size:11px;line-height:1.2;margin:0;max-width:140px;text-align:left}
+  .top.compact .btn{margin-top:0;padding:9px 14px;font-size:13px;border-radius:20px}
+  .section{padding:35px 20px;max-width:700px;margin:auto}
+  .card{background:#fafafa;border:2px solid #eee;border-radius:16px;padding:22px;margin:18px 0;overflow:hidden}
+  .card img{width:100%;border-radius:12px;display:block;margin-bottom:12px;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in}
+  .card h3{margin:5px 0}
+  .card a{color:#111;font-weight:bold}
+  .benef{font-size:17px;line-height:2}
+  .footer{background:#000;color:#aaa;padding:20px;font-size:13px}
+  .lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:100%;max-height:88vh;border-radius:12px;object-fit:contain}
+  .lightbox .close{position:absolute;top:15px;right:20px;color:#fff;font-size:34px;cursor:pointer;background:none;border:none;line-height:1}
+  .lightbox .hint{position:absolute;bottom:18px;left:0;right:0;color:#aaa;font-size:13px}
+</style>
+</head>
+<body>
+<div class="top" id="topHeader">
+  <canvas id="matrixRain"></canvas>
+  <div class="contenido">
+    <h1>ISM</h1>
+    <p>Páginas web que te consiguen clientes</p>
+    <a class="btn" href="https://wa.me/5491164568529?text=Hola%20ISM.%20Quiero%20mi%20p%C3%A1gina%20para%20mi%20negocio">Quiero mi página por WhatsApp</a>
+  </div>
+</div>
+<div class="section">
+  <h2>Ejemplos reales que ya están funcionando</h2>
+  <div class="card">
+    <img src="ref2.jpeg" alt="OscSpa - Spa" onclick="abrir(this.src)">
+    <h3>💆‍♀️ OscSpa - Spa</h3>
+    <p>Turnos, servicios y reserva por WhatsApp</p>
+    <a href="https://oscspa.com.ar" target="_blank">Ver oscspa.com.ar →</a>
+  </div>
+  <div class="card">
+    <img src="ref1.jpeg" alt="Stefi Nail - Uñas" onclick="abrir(this.src)">
+    <h3>💅 Stefi Nail - Uñas</h3>
+    <p>Catálogo, precios y reserva por WhatsApp</p>
+    <a href="https://stefynail.com.ar" target="_blank">Ver stefynail.com.ar →</a>
+  </div>
+  <h2>¿Qué te damos?</h2>
+  <div class="benef">
+    ✅ Turnos directos a tu WhatsApp<br>
+    ✅ Aparecés en Google cuando buscan en tu barrio<br>
+    ✅ Se ve perfecto en el celular de tu clienta<br>
+    ✅ Tu negocio se ve profesional y confiable
+  </div>
+  <a class="btn" href="https://wa.me/5491164568529?text=Hola%20ISM.%20Quiero%20mi%20p%C3%A1gina%20para%20mi%20negocio">Quiero la mía →</a>
+  <p style="color:#666">Sin precio por acá, lo hablamos por WhatsApp y te doy una propuesta para tu negocio.</p>
+</div>
+<div class="footer">ISM - Páginas Web | Buenos Aires, Argentina | WhatsApp 11 6456-8529</div>
+<div class="lightbox" id="lightbox" onclick="cerrar()">
+  <button class="close" onclick="cerrar()">×</button>
+  <img id="lightbox-img" src="" alt="Imagen ampliada">
+  <div class="hint">Tocá en cualquier lado para cerrar</div>
+</div>
+<script>
+  function abrir(src){
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function cerrar(){
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') cerrar();
+  });
+  const topHeader = document.getElementById('topHeader');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 5){
+      topHeader.classList.add('compact');
+    } else {
+      topHeader.classList.remove('compact');
+    }
+  });
+  const canvas = document.getElementById('matrixRain');
+  const ctx = canvas.getContext('2d');
+  function resizeCanvas(){
+    canvas.width = canvas.offsetWidth;
+    canvas.height = canvas.offsetHeight;
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+  const letras = 'ISM01アイエスエム<>/\\#@$%&*';
+  const fontSize = 16;
+  let drops = [];
+  function initDrops(){
+    const columns = Math.floor(canvas.width / fontSize);
+    drops = Array(columns).fill(1);
+  }
+  initDrops();
+  window.addEventListener('resize', initDrops);
+  function draw(){
+    ctx.fillStyle = 'rgba(0,0,0,0.08)';
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle = '#00ff41';
+    ctx.font = fontSize + 'px monospace';
+    for(let i=0; i<drops.length; i++){
+      const char = letras[Math.floor(Math.random()*letras.length)];
+      ctx.fillText(char, i*fontSize, drops[i]*fontSize);
+      if(drops[i]*fontSize > canvas.height && Math.random() > 0.975){
+        drops[i] = 0;
+      }
+      drops[i]++;
+    }
+  }
+  setInterval(draw, 50);
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
+</body>
+</html>
